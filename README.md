@@ -72,6 +72,7 @@ maps/               lot1.txt, lot2.txt
 src/parking_lot.py  the lot: grid, costs, slots, allowed moves
 src/search.py       A* search
 src/csp.py          slot assignment (CSP)
-src/gui.py          pygame window
+src/gui.py          pygame window and animation controls
+src/drawing.py      draws the parking lot, cars, search steps and final paths
 slides/             presentation
 ```
